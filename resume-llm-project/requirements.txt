@@ -1,0 +1,13 @@
+torch
+torchvision
+torchaudio
+transformers
+datasets
+accelerate
+peft
+ms-swift
+vllm
+openai
+tqdm
+requests
+autoawq
